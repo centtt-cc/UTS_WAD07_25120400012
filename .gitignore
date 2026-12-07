@@ -1,11 +1,25 @@
+# Dependencies
+node_modules/
+venv/
+**/venv/
+
 # Python
 __pycache__/
-*.py[cod]
-.venv/
-venv/
-.env
+*.pyc
+*.pyo
 
-# Node / Vue
-node_modules/
+# Vue / Vite
 dist/
-.DS_Store
+.vite/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# VS Code
+.vscode/
+
+# System files
+desktop.ini
+Thumbs.db
