@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "nama": "Monitor LED 24 Inch IPS",
+    "kategori": "Elektronik",
+    "jumlah_stok": 18,
+    "lokasi_gudang": "Gudang A - Rak 01"
+  },
+  {
+    "id": 2,
+    "nama": "Keyboard Mekanikal Wireless",
+    "kategori": "Elektronik",
+    "jumlah_stok": 7,
+    "lokasi_gudang": "Gudang A - Rak 02"
+  },
+  {
+    "id": 3,
+    "nama": "Mouse Optik Ergonomis",
+    "kategori": "Elektronik",
+    "jumlah_stok": 0,
+    "lokasi_gudang": "Gudang A - Rak 02"
+  },
+  {
+    "id": 4,
+    "nama": "Webcam Full HD 1080p",
+    "kategori": "Elektronik",
+    "jumlah_stok": 14,
+    "lokasi_gudang": "Gudang A - Rak 03"
+  },
+  {
+    "id": 5,
+    "nama": "Kertas HVS A4 80gsm (Rim)",
+    "kategori": "Alat Tulis Kantor",
+    "jumlah_stok": 45,
+    "lokasi_gudang": "Gudang B - Rak 01"
+  },
+  {
+    "id": 6,
+    "nama": "Spidol Whiteboard Hitam (Box)",
+    "kategori": "Alat Tulis Kantor",
+    "jumlah_stok": 6,
+    "lokasi_gudang": "Gudang B - Rak 02"
+  },
+  {
+    "id": 7,
+    "nama": "Tinta Printer Black Pigment",
+    "kategori": "Alat Tulis Kantor",
+    "jumlah_stok": 0,
+    "lokasi_gudang": "Gudang B - Rak 03"
+  },
+  {
+    "id": 8,
+    "nama": "Map Ordner Folio 7cm",
+    "kategori": "Alat Tulis Kantor",
+    "jumlah_stok": 32,
+    "lokasi_gudang": "Gudang B - Rak 01"
+  },
+  {
+    "id": 9,
+    "nama": "Kursi Kerja Jaring Ergonomis",
+    "kategori": "Furnitur",
+    "jumlah_stok": 12,
+    "lokasi_gudang": "Gudang C - Area 01"
+  },
+  {
+    "id": 10,
+    "nama": "Meja Kerja Kayu 120x60cm",
+    "kategori": "Furnitur",
+    "jumlah_stok": 4,
+    "lokasi_gudang": "Gudang C - Area 01"
+  },
+  {
+    "id": 11,
+    "nama": "Lemari Arsip Besi 2 Pintu",
+    "kategori": "Furnitur",
+    "jumlah_stok": 2,
+    "lokasi_gudang": "Gudang C - Area 02"
+  },
+  {
+    "id": 12,
+    "nama": "Rak Display Besi 5 Susun",
+    "kategori": "Furnitur",
+    "jumlah_stok": 0,
+    "lokasi_gudang": "Gudang C - Area 02"
+  },
+  {
+    "id": 13,
+    "nama": "Switch Gigabit 16-Port",
+    "kategori": "Jaringan & Server",
+    "jumlah_stok": 9,
+    "lokasi_gudang": "Gudang A - Rak 05"
+  },
+  {
+    "id": 14,
+    "nama": "Kabel LAN Cat6 (Roll 100m)",
+    "kategori": "Jaringan & Server",
+    "jumlah_stok": 15,
+    "lokasi_gudang": "Gudang A - Rak 05"
+  },
+  {
+    "id": 15,
+    "nama": "Router Dual-Band Wi-Fi 6",
+    "kategori": "Jaringan & Server",
+    "jumlah_stok": 5,
+    "lokasi_gudang": "Gudang A - Rak 04"
+  },
+  {
+    "id": 16,
+    "nama": "UPS Backup Power 1200VA",
+    "kategori": "Jaringan & Server",
+    "jumlah_stok": 11,
+    "lokasi_gudang": "Gudang A - Rak 06"
+  },
+  {
+    "id": 17,
+    "nama": "Kardus Packing 40x30x30cm",
+    "kategori": "Logistik & Kemasan",
+    "jumlah_stok": 60,
+    "lokasi_gudang": "Gudang D - Zona 01"
+  },
+  {
+    "id": 18,
+    "nama": "Bubble Wrap Roll 125cm x 50m",
+    "kategori": "Logistik & Kemasan",
+    "jumlah_stok": 8,
+    "lokasi_gudang": "Gudang D - Zona 01"
+  },
+  {
+    "id": 19,
+    "nama": "Lakban Bening 48mm (Selop)",
+    "kategori": "Logistik & Kemasan",
+    "jumlah_stok": 25,
+    "lokasi_gudang": "Gudang D - Zona 02"
+  },
+  {
+    "id": 20,
+    "nama": "Label Thermal Resi 100x150mm",
+    "kategori": "Logistik & Kemasan",
+    "jumlah_stok": 0,
+    "lokasi_gudang": "Gudang D - Zona 02"
+  },
+  {
+    "id": 21,
+    "nama": "Cairan Pembersih Layar 250ml",
+    "kategori": "Perlengkapan Kebersihan",
+    "jumlah_stok": 20,
+    "lokasi_gudang": "Gudang B - Rak 05"
+  },
+  {
+    "id": 22,
+    "nama": "Lap Microfiber Anti-Gores",
+    "kategori": "Perlengkapan Kebersihan",
+    "jumlah_stok": 16,
+    "lokasi_gudang": "Gudang B - Rak 05"
+  },
+  {
+    "id": 23,
+    "nama": "Disinfektan Spray Ruangan 500ml",
+    "kategori": "Perlengkapan Kebersihan",
+    "jumlah_stok": 3,
+    "lokasi_gudang": "Gudang B - Rak 06"
+  },
+  {
+    "id": 24,
+    "nama": "Sarung Tangan Kerja Anti-Slip",
+    "kategori": "Logistik & Kemasan",
+    "jumlah_stok": 28,
+    "lokasi_gudang": "Gudang D - Zona 03"
+  }
+]
